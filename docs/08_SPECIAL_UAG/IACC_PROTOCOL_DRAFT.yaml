@@ -1,0 +1,15 @@
+protocol: "IACC"
+version: "0.1"
+agents:
+  - BA-Agent
+  - SEC-Agent
+  - ARCH-Agent
+fields:
+  - intent
+  - goal
+  - decision
+  - risk_level
+flows:
+  - parallel_call
+  - consensus
+  - veto

@@ -1,0 +1,47 @@
+project: "UniversalAgent"
+version: "1.0"
+owner_role: "UAG-BA-01"
+
+business_context:
+  problem: "Разрозненные ИИ-сервисы, отсутствие контроля."
+  goals:
+    - "Единая точка входа"
+    - "Оркестрация моделей"
+    - "Прозрачность решений"
+
+actors:
+  - User
+  - BA_Agent
+  - SEC_Agent
+  - ARCH_Agent
+  - ExternalModel
+
+functional_requirements:
+  - id: FR-01
+    description: "Мульти-модельный обработчик запросов"
+  - id: FR-02
+    description: "Многоагентное взаимодействие (IACC)"
+  - id: FR-03
+    description: "RAG-ядро корпоративной базы знаний"
+  - id: FR-04
+    description: "Режим принятия решений с голосованием"
+  - id: FR-05
+    description: "Интеграция с сервисами 1С/CRM/API"
+
+non_functional_requirements:
+  security:
+    - "Zero Trust"
+    - "KM-6 Safety Contract"
+    - "Auditability 100%"
+  compliance:
+    - "FZ152"
+    - "FSTEK21"
+    - "ISO42001"
+  performance:
+    - "Response ≤ 5 sec"
+
+acceptance_criteria:
+  - id: AC-01
+    description: "Каждое решение содержит обоснование."
+  - id: AC-02
+    description: "Все действия агентов логируются."

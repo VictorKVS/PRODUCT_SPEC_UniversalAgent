@@ -1,0 +1,6 @@
+@startuml
+User --> UAG
+UAG --> Models
+Models --> UAG
+UAG --> Logs
+@enduml

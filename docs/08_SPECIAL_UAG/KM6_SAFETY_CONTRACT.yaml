@@ -1,0 +1,8 @@
+km6:
+  risk_levels: [low, medium, high]
+  required_logs: true
+  veto_right: "SEC-Agent"
+  required_fields:
+    - reasoning
+    - confidence
+    - model_origin

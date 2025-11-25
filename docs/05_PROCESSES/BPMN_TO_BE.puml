@@ -1,0 +1,9 @@
+@startuml
+title TO-BE: Universal Agent orchestrator
+User -> UAG: Request
+UAG -> BA-Agent: Analyse
+UAG -> ExternalModels: Parallel Calls
+ExternalModels --> UAG: Responses
+UAG -> SEC-Agent: Safety Check
+UAG -> User: Final Answer
+@enduml

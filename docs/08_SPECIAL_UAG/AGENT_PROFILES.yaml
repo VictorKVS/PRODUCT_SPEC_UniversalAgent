@@ -1,0 +1,12 @@
+agents:
+  BA-Agent:
+    role: "Business reasoning"
+    permissions: ["analyse", "rewrite", "check_consistency"]
+
+  SEC-Agent:
+    role: "Security & Compliance"
+    permissions: ["risk_check", "veto", "approve"]
+
+  ARCH-Agent:
+    role: "Architecture"
+    permissions: ["structure", "validate_schemas"]

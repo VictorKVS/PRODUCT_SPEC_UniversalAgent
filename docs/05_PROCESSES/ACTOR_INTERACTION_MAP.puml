@@ -1,0 +1,6 @@
+@startuml
+User -> BA-Agent
+BA-Agent -> ARCH-Agent
+ARCH-Agent -> SEC-Agent
+SEC-Agent -> Models
+@enduml
